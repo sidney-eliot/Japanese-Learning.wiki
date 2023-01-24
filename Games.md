@@ -117,9 +117,6 @@ Rocket League on Steam doesn't have Japanese language to choose from. To switch 
 |プレイ|Play
 |終了|Quit|終了 (しゅうりょう)<br>終 (kanji) end, finish<br>了 (kanji) complete, finish
 |パーティ作成|Create Party|パーティparty<br>作成 (さくせい) making
-|オンライン|Online
-|オフライン|Offline
-|???遠|Away|遠 distant<br>
 |招待|Invite
 |カジュアル|Casual|
 |コソペテイテイブ|Competitive|
