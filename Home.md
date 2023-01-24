@@ -1,0 +1,3 @@
+Welcome to the Japanese wiki!
+
+A Work in progress ...
