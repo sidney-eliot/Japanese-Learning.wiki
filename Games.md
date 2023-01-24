@@ -36,29 +36,41 @@ Things that make this game good for learning Japanese:
 
 ## Important Vocab
 
-### Menus
-|Jap|Eng|Broken down
+### Main Menus
+|JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Continue your adventure.|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>をする|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>する to do
 |Delete an adventure log.|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>の<ruby>書<rt>しょ</rt></ruby>を<ruby>消<rt>け</rt></ruby>す|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br><ruby>書<rt>しょ</rt></ruby> book<br><ruby>消<rt>け</rt></ruby>す to erase
 |Video Settings|プレイ初期設定|プレイ play<br>初期設定 default settings, initial settings<br>初期 early days<br>設定 options setting, preference setting, configuration 
 |Audio Settings|
 |Play Time|プレイ時間|プレイ play<br>時間 time<br>
+|Yes|はい|
+|No|いいえ
+
+
+### Other Menus
+|JAP (word in game)|ENG (word in game)|Broken Down
+|:-:|:-:|:-:
 |Items|どうぐ|どうぐ (道具) tool, instrument, utensil, apparatus, device
 |Equipment|そうび (装備)|装 clothing, dressing<br>装 (kanji) attire, dress, pretend, disguise, profess<br>備 (kanji) equip, provision, preparation
 |Attributes|つよさ|つよさ (強さ) strength, power<br>強 (kanji) strong
-|Magic|さくせん|~ very strange choise ~
+|Magic|さくせん|~ very strange choice ~
 |Party Talk|なかま|なかま (仲間) companion, fellow, friend, mate, comrade, partner<br>仲 relationship
-|Misc.|さくせん|~ very strange choise ~
-|Open Map|地図をみる|地図 map<br>みる (見る) to see, to look
-|Current Objective|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>ガイド|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>ガイド guide
+|Misc.|さくせん|~ very strange choice ~
+|-|-|-
 |Item Bag|どうぐぶくろ|どうぐ (道具) tool, instrument, utensil, apparatus, device<br>ぶくろ (袋) bag, sack, pouch
 |Equipment Bag|そうびぶくろ|そうび (装備) equipment<br>ぶくろ (袋) bag, sack, pouch
 |Important Items|だいじなもの|だいじ (大事) important<br>
 |Inventory|もちもの|もちもの (持ち物) one's belongings, one's property
 |Everyone|ぜんいん|ぜんいん (全員) all members, everybody, whole crew
-|Nothing|さうびなし|~ very strange choise ~
 |-|-|-
+|Heal All|まんたん|
+|Exit Game|ゲームを終了|ゲーム game<br>終了end, close, termination<br>終 (kanji) end, finish
+|Return to Title Screen|タイトルへもどる|タイトル title<br>もどる (戻る) to turn back<br>戻 (kanji) return, revert, go backwards
+
+### Stats Menu
+|JAP (word in game)|ENG (word in game)|Broken Down
+|:-:|:-:|:-:
 |Attack (Power)|こうげき力|こうげき (攻撃)<br>攻 (kanji) aggression, attack<br>撃 (kanji) beat, attack, defeat, conquer
 |Defence (Power)|しゆび力|しゆび (警備)<br>警 (kanji) admonish, commandment<br>備 (kanji) equip, provision, preparation
 |Agility|すばやさ|
@@ -70,21 +82,50 @@ Things that make this game good for learning Japanese:
 |Resilience|みのまもり|み (実) fruit ???<br>まもり (守り) protection, defense, defence<br>守 (kanji) guard, protect, defend, obey
 |Deftness|きようさ|
 |Charm|みりよく|みりょく (魅力) charm, glamor, attraction, appeal<br>力 (kanji) power<br>魅 (kanji) charm, bewitch
-|-|-|-
-|Heal All|まんたん|
-|Exit Game|ゲームを終了|ゲーム game<br>終了end, close, termination<br>終 (kanji) end, finish
-|Return to Title Screen|タイトルへもどる|タイトル title<br>もどる (戻る) to turn back<br>戻 (kanji) return, revert, go backwards
-|Yes|はい|
-|No|いいえ
-
- 
 
 
+### Other Menu Text
+|JAP (word in game)|ENG (word in game)|Broken Down
+|:-:|:-:|:-:
+|Open Map|地図をみる|地図 map<br>みる (見る) to see, to look
+|Current Objective|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>ガイド|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>ガイド guide
+
+
+### Items
+|JAP (word in game)|ENG (word in game)|Broken Down
+|:-:|:-:|:-:
+|Nothing|さうびなし|~ very strange choice ~
+
+### Names
+|Eng|Jap|Pronounced by voice actors
+|:-:|:-:|:-:
+|Emma|エマ|Gemma
 
 # Persona 5 Strikers [^](#Table-Of-Content)
 
 
 # Rocket League [^](#Table-Of-Content)
+## Foreword
+Rocket League on Steam doesn't have Japanese language to choose from. To switch the games language to Japanese add following command into Rocket League's Launch Options: 
+```
+-Language=JPN
+```
+
+## Important Vocab
+|Jap|Eng|Broken down
+|:-:|:-:|:-:
+|プレイ|Play
+|終了|Quit|終了 (しゅうりょう)<br>終 (kanji) end, finish<br>了 (kanji) complete, finish
+|パーティ作成|Create Party|パーティparty<br>作成 (さくせい) making
+|オンライン|Online
+|オフライン|Offline
+|???遠|Away|遠 distant<br>
+|招待|Invite
+|カジュアル|Casual|
+|コソペテイテイブ|Competitive|
+|2対2|2v2/ 2 on 2|対 (kanji) versus, opposite<br>対 (つい) pair, couple, set
+|全敗|Matches|全敗 (ぜんぱい)
+|戻る|Back|戻る (もどる)<br> (kanji)戻 return, revert, go backwards
 
 
 # Overwatch [^](#Table-Of-Content)
