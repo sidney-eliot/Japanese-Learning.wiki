@@ -1,0 +1,100 @@
+# Table Of Content
+- [General](#General-)
+- [Dragon Quest XI](#Dragon-Quest-XI-Definitive-Edition-)
+- [Persona 5 Strikers](#Persona-5-Strikers-)
+- [Rocket League](#Rocket-League-)
+- [Overwatch](#Overwatch-)
+- [League of Legends](#League-of-Legends-)
+
+
+# General [^](#Table-Of-Content)
+
+
+# Dragon Quest XI Definitive Edition [^](#Table-Of-Content)
+
+## Foreword
+
+The Japanese and international version of this game are quite different. The Japanese version completely lacks any sort of voice acting and is also missing allot of content and polish. It's also harder to get this version due to region locking. The international version has both English and Japanese (dubbed) voice acting as well as more content, it however does not have any Japanese text. The solution is to get the international version and use these 2 mods ([x](), [y]()) to add the Japanese text back in. Currently these mods don't have Furigana, but that might be added in the future.
+
+Things that make this game good for learning Japanese:
+- Japanese voice acting and text
+- Almost all dialog is press to continue, even in cut senses
+- Furigana (only JP version, currently not in the mod)
+- Recap of what happened every time you start the game
+- Google Spreadsheet of the entire Japanese and English dialog
+
+## Resources From Mod Author and Others
+- [DQXI-S Full Dialogue Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
+- [DQXI-S Cutscene Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
+---
+- [Monster Names](https://www.nexusmods.com/dragonquestxi/articles/7)
+- [Location Names](https://www.nexusmods.com/dragonquestxi/articles/8)
+- [Character Names](https://www.nexusmods.com/dragonquestxi/articles/12)
+- [Spell Names](https://www.nexusmods.com/dragonquestxi/articles/6)
+---
+- [Learn Japanese from Dragon Quest 11 | Japanese Quest](https://www.youtube.com/playlist?list=PLUiSI6qGVDKuIxBYyiL1AHInwe7_HZc5B)
+
+## Important Vocab
+
+### Menus
+|Jap|Eng|Broken down
+|:-:|:-:|:-:
+|Continue your adventure.|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>をする|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>する to do
+|Delete an adventure log.|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>の<ruby>書<rt>しょ</rt></ruby>を<ruby>消<rt>け</rt></ruby>す|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br><ruby>書<rt>しょ</rt></ruby> book<br><ruby>消<rt>け</rt></ruby>す to erase
+|Video Settings|プレイ初期設定|プレイ play<br>初期設定 default settings, initial settings<br>初期 early days<br>設定 options setting, preference setting, configuration 
+|Audio Settings|
+|Play Time|プレイ時間|プレイ play<br>時間 time<br>
+|Items|どうぐ|どうぐ (道具) tool, instrument, utensil, apparatus, device
+|Equipment|そうび (装備)|装 clothing, dressing<br>装 (kanji) attire, dress, pretend, disguise, profess<br>備 (kanji) equip, provision, preparation
+|Attributes|つよさ|つよさ (強さ) strength, power<br>強 (kanji) strong
+|Magic|さくせん|~ very strange choise ~
+|Party Talk|なかま|なかま (仲間) companion, fellow, friend, mate, comrade, partner<br>仲 relationship
+|Misc.|さくせん|~ very strange choise ~
+|Open Map|地図をみる|地図 map<br>みる (見る) to see, to look
+|Current Objective|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>ガイド|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>ガイド guide
+|Item Bag|どうぐぶくろ|どうぐ (道具) tool, instrument, utensil, apparatus, device<br>ぶくろ (袋) bag, sack, pouch
+|Equipment Bag|そうびぶくろ|そうび (装備) equipment<br>ぶくろ (袋) bag, sack, pouch
+|Important Items|だいじなもの|だいじ (大事) important<br>
+|Inventory|もちもの|もちもの (持ち物) one's belongings, one's property
+|Everyone|ぜんいん|ぜんいん (全員) all members, everybody, whole crew
+|Nothing|さうびなし|~ very strange choise ~
+|-|-|-
+|Attack (Power)|こうげき力|こうげき (攻撃)<br>攻 (kanji) aggression, attack<br>撃 (kanji) beat, attack, defeat, conquer
+|Defence (Power)|しゆび力|しゆび (警備)<br>警 (kanji) admonish, commandment<br>備 (kanji) equip, provision, preparation
+|Agility|すばやさ|
+|Magical Might (Power)|こうげき魔力|魔 (kanji) witch, demon, evil spirit
+|Magical Mending (Power)|かいふく魔力|かいふく (回復) estoration, recovery<br>魔 (kanji) witch, demon, evil spirit<br>復 (kanji) restore, revert
+|Maximum HP|さいだいHP|さいだい (最大) biggest, largest, maximum<br>最 (さい) the most, the extreme<br>最 (さい) (kanji) utmost, most, extreme<br>大 (だい) (kanji) large 
+|Maximum HP|さいだいMP|さいだい (最大) biggest, largest, maximum<br>最 (さい) the most, the extreme<br>最 (さい) (kanji) utmost, most, extreme<br>大 (だい) (kanji) large 
+|Strength|ちから|ちから (力) force, strength, might<br>力 (kanji) power
+|Resilience|みのまもり|み (実) fruit ???<br>まもり (守り) protection, defense, defence<br>守 (kanji) guard, protect, defend, obey
+|Deftness|きようさ|
+|Charm|みりよく|みりょく (魅力) charm, glamor, attraction, appeal<br>力 (kanji) power<br>魅 (kanji) charm, bewitch
+|-|-|-
+|Heal All|まんたん|
+|Exit Game|ゲームを終了|ゲーム game<br>終了end, close, termination<br>終 (kanji) end, finish
+|Return to Title Screen|タイトルへもどる|タイトル title<br>もどる (戻る) to turn back<br>戻 (kanji) return, revert, go backwards
+|Yes|はい|
+|No|いいえ
+
+ 
+
+
+
+# Persona 5 Strikers [^](#Table-Of-Content)
+
+
+# Rocket League [^](#Table-Of-Content)
+
+
+# Overwatch [^](#Table-Of-Content)
+
+
+# League of Legends [^](#Table-Of-Content)
+
+
+
+
+
+
+
