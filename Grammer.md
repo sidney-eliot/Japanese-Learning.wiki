@@ -36,7 +36,7 @@ There are three ways to say 0:
 
 - The Japanese word 零 (れい), but it's hardly used in modern day Japanese. Still used with temperatures, 0° for example
 - The borrowed Katakana word ゼロ, is the most popular
-- One can also say 丸 (まる), it technically means "circle". Nowadays only used in building numbers, 202 for example
+- One can also say 丸 (まる), which technically means "circle". Nowadays only used in building numbers, 202 for example
 
 |Number|Breakdown|Kanji|Kango Breakdown|Kango Number
 |:-:|:-:|:-:|:-:|:-:
