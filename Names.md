@@ -5,7 +5,7 @@ Many Japanese names have both a longer and shorter form. To determine which form
 It's worth noting that the meaning can differ between its short and long forms. The meaning of "Ai" and "Aiko" for example depends on the kanji characters used. The most common meanings for "Ai" include "love", "indigo", and "affection", while the most common meanings for "Aiko" include "beloved child" and "little love".
 
 
-|English Name|Kanji Name|Name Meaning|x
+|English Name|Kanji Name|Name Meaning|Appearance of Name
 |:-:|:-:|:-:|:-:
 |[Aiko](https://en.wikipedia.org/wiki/Aiko)/ [Ai](https://en.wikipedia.org/wiki/Ai_(given_name))|爱子|child of love/ love, affection|"Aiko Tachibana" from "A.I.C.O. -Incarnation-"
 |[Sachiko](https://en.wikipedia.org/wiki/Sachiko)/ [Sachi](https://en.wikipedia.org/wiki/Sachi_(name))|幸子|child of bliss, child of happiness|"Juraku Sachiko" from "Kakegurui Twin"
