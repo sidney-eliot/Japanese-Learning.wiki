@@ -13,6 +13,9 @@ It's worth noting that the meaning can differ between its short and long forms. 
 |[Asuna](https://en.wikipedia.org/wiki/Asuna)|||"Yuuki Asuna" from "Sword Art Online"
 |[Chika](https://en.wikipedia.org/wiki/Chika_(Japanese_given_name))|||"Chika Fujiwara"(千花) from "Love is War"
 |[Misaki](https://en.wikipedia.org/wiki/Misaki_(name))/ [Misa](https://en.wikipedia.org/wiki/Misa)|||"Misa Amane"(弥 海砂) from "Death Note"
+|[Rin](https://en.wikipedia.org/wiki/Rin_(given_name))|||"Rin Tohsaka"(遠坂 凛)) from "Fate/stay night"
+|[Sakura](https://en.wikipedia.org/wiki/Sakura_(name))|||"Sakura Yamauchi" from "I want to eat your pancreas" ,"Sakura Haruno"(春野 サクラ) from "Naruto"
+|[Koko](https://en.wikipedia.org/wiki/Koko)|||"Koko Kaga" from "Golden Time"
 
 # Sort in
 - https://japanese-names.info
