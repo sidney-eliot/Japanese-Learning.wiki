@@ -5,56 +5,17 @@ Many Japanese names have both a longer and shorter form. To determine which form
 It's worth noting that the meaning can differ between its short and long forms. The meaning of "Ai" and "Aiko" for example depends on the kanji characters used. The most common meanings for "Ai" include "love", "indigo", and "affection", while the most common meanings for "Aiko" include "beloved child" and "little love".
 
 
-
 |English Name|Kanji Name|Name Meaning|x
 |:-:|:-:|:-:|:-:
-|[Aiko](https://en.wikipedia.org/wiki/Aiko)/ Ai|爱子|child of love/ love, affection|"Aiko Tachibana" from "A.I.C.O. -Incarnation-"
-|[Sachiko](https://en.wikipedia.org/wiki/Sachiko)/ Sachi|幸子|child of bliss, child of happiness|"Juraku Sachiko" from "Kakegurui Twin"
-|[Masako](https://en.wikipedia.org/wiki/Masako)|雅子|elegant child, graceful child, righteous child|
+|[Aiko](https://en.wikipedia.org/wiki/Aiko)/ [Ai](https://en.wikipedia.org/wiki/Ai_(given_name))|爱子|child of love/ love, affection|"Aiko Tachibana" from "A.I.C.O. -Incarnation-"
+|[Sachiko](https://en.wikipedia.org/wiki/Sachiko)/ [Sachi](https://en.wikipedia.org/wiki/Sachi_(name))|幸子|child of bliss, child of happiness|"Juraku Sachiko" from "Kakegurui Twin"
 |[Asuka](https://en.wikipedia.org/wiki/Asuka_(name))|飛鳥|tomorrow, fragrance, fly|"Asuka Langley Soryu" from "Neon Genesis Evangelion"
-|[Asaka](https://en.wikipedia.org/wiki/Asaka)|浅賀|fragrant morning, morning’s scent|
-|[Asuna](https://en.wikipedia.org/wiki/Asuna)
+|[Asuna](https://en.wikipedia.org/wiki/Asuna)|||"Yuuki Asuna" from "Sword Art Online"
+|[Chika](https://en.wikipedia.org/wiki/Chika_(Japanese_given_name))|||"Chika Fujiwara"(千花) from "Love is War"
+|[Misa](https://en.wikipedia.org/wiki/Misa)|||"Misa Amane" from "Death Note"
 
-# Sort through
-
-|Asaka|朝香||
-|Chieko|知恵子|Wise child|
-|Emiko|恵美子|Beautiful blessing child|
-|Fumiko|文子|Child of culture|
-|Haruka|遥|Far away|
-|Kaori|香|Fragrant|
-|Keiko|恵子|Child of blessing|
-|Kimiko|君子|Child of the ruler|
-|Koharu|小春|Little spring|
-|Mai|舞|Dance|
-|Masako|雅子|Elegant child|
-|Michiko|道子|Child of the path|
-|Naoko|直子|Honest child|
-|Noriko|紀子|Child of history|
-|Rei|麗|Beautiful|
-|Rika|里香|Fragrant village|
-|Rikako|里香子|Fragrant village child|
-|Sakura|桜|Cherry blossom|
-|Tomoko|智子|Intelligent child|
-|Yumi|弓|Bow|
-|Arisa|有紗|Existing silk|
-|Ayumi|歩夢|Walk dream|
-|Etsuko|悦子|Joyful child|
-|Hikaru|光|Light|
-|Hitomi|瞳|Pupil|
-|Kanako|加奈子|Add child|
-|Kazumi|和美|Harmony beauty|
-|Kumi|久美|Long time beauty|
-|Maki|真希|True hope|
-|Mayu|真由|True reason|
-|Midori|みどり|Green|
-|Mika|美香|Beautiful fragrance|
-|Minako|美奈子|Beautiful fruit child|
-|Misaki|美咲|Beautiful bloom|
-|Nanako|菜々子|Vegetable vegetable child|
-|Natsumi|夏美|Summer beauty|
-|Rina|莉奈|Jasmine|
-|Risa|理紗|Reason silk|
-|Saki|咲|Bloom|
-|Sora|空|Sky|
-|Tamiko|玉子|Jewel child|
+# Sort in
+- https://japanese-names.info
+- https://en.wikipedia.org/wiki/Category:Japanese_feminine_given_names
+- https://www.verywellfamily.com/most-popular-japanese-baby-names-2028078
+- https://voyapon.com/most-popular-first-names-japan/
