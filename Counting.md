@@ -1,4 +1,3 @@
-# Counting
 There are 2 ways of counting in Japanese Wago and Kango. For greater numbers than ten, Kango is usually used.
 
 |Number|KANGO|KANGO Reading|WAGO|WAGO Reading
