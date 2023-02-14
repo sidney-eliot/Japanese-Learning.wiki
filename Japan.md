@@ -29,7 +29,7 @@ _🎌 = Capital_
 ## Sites
 |Sites|Location|About|-
 |:-:|:-:|:-:|:-:
-|Mount Fuji (Fuji-san)|Honshu Island<br>-<br>Close to Yamanashi<br>(in Chubu)<br>and Shizuoka<br>(in Chubu)|3,700 meters|<img src="https://user-images.githubusercontent.com/85735034/210186066-e83a97fd-3ee4-4176-82ac-76b02d396834.png" width="400">
+|Mount Fuji (Fuji-san)|Honshu Island<br>-<br>Close to Yamanashi<br>(in Chubu)<br>and Shizuoka<br>(in Chubu)|3,700 meters height|<img src="https://user-images.githubusercontent.com/85735034/210186066-e83a97fd-3ee4-4176-82ac-76b02d396834.png" width="400">
 |Itsukushima Shrine|Hiroshima<br>(in Chugoku)||<img src="https://user-images.githubusercontent.com/85735034/210186122-43847252-33e7-4c2b-95de-8bfd528a6150.png" width="400">
 |Kiyomizu-dera temple|Kyoto<br>(in Kansai)||<img src="https://user-images.githubusercontent.com/85735034/210186260-19978f81-4e49-4946-9d47-8f938cd225b5.png" width="400">
 |Tokyo Tower|Tokyo<br>(in Kanto)||<img src="https://user-images.githubusercontent.com/85735034/210186704-7f75a821-c6c1-422d-95a7-891407577bd1.png" width="400">
