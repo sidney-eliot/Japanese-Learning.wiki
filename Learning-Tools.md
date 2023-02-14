@@ -1,4 +1,4 @@
-# Learning Kana
+# General
 - [Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955) app _(IOS/ Mac - free)_
 - [Anki](https://apps.ankiweb.net/) _(Android/ Windows/ IOS/ Mac/ Browser - with cross platform sync - paid on IOS/ Mac)_
 - [Migaku](https://www.migaku.io/) power tool (paid)
