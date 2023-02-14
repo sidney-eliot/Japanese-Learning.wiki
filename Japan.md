@@ -38,7 +38,7 @@ _🎌 = Capital_
 
 
 ## Cities From Entertainment Media
-- Bunny girl senpai: Takes place in Fujisawa (a city in Kanagawa Prefecture) (in Kanto)
+- Bunny girl senpai: Takes place in Fujisawa (a city in Kanagawa Prefecture in Kanto)
 
 
 
