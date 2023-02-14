@@ -37,7 +37,7 @@ _🎌 = Capital_
 |Enoshima Aquarium|Kanagawa<br>(in Kanto)||<img src="https://user-images.githubusercontent.com/85735034/210186557-3ae7d5b3-d250-4785-bcc7-98e50d0e9334.png" width="400">
 
 
-## Cities From Culture
+## Cities From Entertainment Media
 - Bunny girl senpai: Takes place in Fujisawa (a city in Kanagawa Prefecture) (in Kanto)
 
 
