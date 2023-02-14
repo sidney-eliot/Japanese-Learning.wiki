@@ -16,7 +16,7 @@
 
 _Total population: 125.7 million_
 
-_🏝 = Island_
+_🏝 = Island_<br>
 _🎌 = Capital_
 
 ## These Regions Are Across Japans 5 Islands
