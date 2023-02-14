@@ -17,6 +17,7 @@
 _Total population: 125.7 million_
 
 _🏝 = Island_
+_🎌 = Capital_
 
 ## These Regions Are Across Japans 5 Islands
 - Hokkaido
