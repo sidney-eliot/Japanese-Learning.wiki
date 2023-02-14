@@ -1,8 +1,8 @@
 # General
-- [Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955) app _(IOS/ Mac - free)_
+- [Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955) _(IOS/ Mac - free)_
 - [Anki](https://apps.ankiweb.net/) _(Android/ Windows/ IOS/ Mac/ Browser - with cross platform sync - paid on IOS/ Mac)_
 - [Migaku](https://www.migaku.io/) power tool (paid)
-- [TODAI: Easy Japanese News](https://easyjapanese.net/) app (Android/ IOS/ Mac/ Browser - free)
+- [TODAI: Easy Japanese News](https://easyjapanese.net/) (Android/ IOS/ Mac/ Browser - free)
 
 
 # Dictionaries
