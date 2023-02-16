@@ -1,3 +1,6 @@
+Unlike English where there are 2 different words for the country name and language name like "Japan" and "Japanese", Japanese uses only one word. "日本" in this case.
+
+
 |Country|Kanji|Hiragana/ Katakana|
 |:-:|:-:|:-:
 |Country|国|くに
@@ -23,16 +26,3 @@
 |Egypt|-|エジプト
 |Africa|-|アフリカ
 |Russia|-|ロシア
-
-
-|Language|Kanji|Hiragana/ Katakana|
-|:-:|:-:|:-:
-|Japanese|
-|English|
-|German|
-|Frensh|
-|Chinese|
-|Korean|
-
-|European|
-|Asian|
