@@ -1,4 +1,5 @@
 ## Syllabaries/ Words Learning
+- [realkana](https://realkana.com/)
 - [Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955) _(IOS/ Mac - free)_
 - [Anki](https://apps.ankiweb.net/) _(Android/ Windows/ IOS/ Mac/ Browser - with cross platform sync - paid on IOS/ Mac)_
 - [Migaku](https://www.migaku.io/) power tool _(paid)_
@@ -26,3 +27,13 @@
 - [Alc](https://eow.alc.co.jp/)
 - [Shirabe Jisho](https://ricoapps.com/) app _(IOS/ Mac - free)_
 - [Japanese](http://japaneseapp.com/) app by renzo Inc. _(Android/ IOS/ Mac - free)_
+
+
+
+# Sort In
+
+- [Japanese learning sub-reddit Starter Guide](https://www.reddit.com/r/LearnJapanese/wiki/index/startersguide)
+- [Japanese learning sub-reddit Resources](https://www.reddit.com/r/LearnJapanese/wiki/index/resources/)
+- [Tae Kim’s Guide to Learning Japanese](http://www.guidetojapanese.org/learn/complete)
+- [Pomax's Introduction to Japanese](https://pomax.github.io/nrGrammar/)
+- [Imabi](https://imabi.net/)
