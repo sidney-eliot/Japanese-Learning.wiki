@@ -2,6 +2,7 @@
 - [General](#General-)
 - [Dragon Quest XI](#Dragon-Quest-XI-Definitive-Edition-)
 - [Persona 5 Strikers](#Persona-5-Strikers-)
+- [Yakuza 0](#Yakuza-0-)
 - [Rocket League](#Rocket-League-)
 - [Overwatch](#Overwatch-)
 - [League of Legends](#League-of-Legends-)
@@ -12,7 +13,7 @@
 
 # Dragon Quest XI Definitive Edition [^](#Table-Of-Content)
 
-## Foreword
+### Foreword
 
 The Japanese and international version of this game are quite different. The Japanese version completely lacks any sort of voice acting and is also missing allot of content and polish. It's also harder to get this version due to region locking. The international version has both English and Japanese (dubbed) voice acting as well as more content, it however does not have any Japanese text. The solution is to get the international version and use these 2 mods ([x](), [y]()) to add the Japanese text back in. Currently these mods don't have Furigana, but that might be added in the future.
 
@@ -23,7 +24,7 @@ Things that make this game good for learning Japanese:
 - Recap of what happened every time you start the game
 - Google Spreadsheet of the entire Japanese and English dialog
 
-## Resources From Mod Author and Others
+### Resources From Mod Author and Others
 - [DQXI-S Full Dialogue Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
 - [DQXI-S Cutscene Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
 ---
@@ -34,9 +35,9 @@ Things that make this game good for learning Japanese:
 ---
 - [Learn Japanese from Dragon Quest 11 | Japanese Quest](https://www.youtube.com/playlist?list=PLUiSI6qGVDKuIxBYyiL1AHInwe7_HZc5B)
 
-## Important Vocab
+### Important Vocab
 
-### Main Menus
+#### Main Menus
 |JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Continue your adventure.|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>をする|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>する to do
@@ -48,7 +49,7 @@ Things that make this game good for learning Japanese:
 |No|いいえ
 
 
-### Other Menus
+#### Other Menus
 |JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Items|どうぐ|どうぐ (道具) tool, instrument, utensil, apparatus, device
@@ -68,7 +69,7 @@ Things that make this game good for learning Japanese:
 |Exit Game|ゲームを終了|ゲーム game<br>終了end, close, termination<br>終 (kanji) end, finish
 |Return to Title Screen|タイトルへもどる|タイトル title<br>もどる (戻る) to turn back<br>戻 (kanji) return, revert, go backwards
 
-### Stats Menu
+#### Stats Menu
 |JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Attack (Power)|こうげき力|こうげき (攻撃)<br>攻 (kanji) aggression, attack<br>撃 (kanji) beat, attack, defeat, conquer
@@ -84,34 +85,35 @@ Things that make this game good for learning Japanese:
 |Charm|みりよく|みりょく (魅力) charm, glamor, attraction, appeal<br>力 (kanji) power<br>魅 (kanji) charm, bewitch
 
 
-### Other Menu Text
+#### Other Menu Text
 |JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Open Map|地図をみる|地図 map<br>みる (見る) to see, to look
 |Current Objective|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby>ガイド|<ruby>冒<rt>ぼう</rt>険<rt>けん</rt></ruby> adventure<br>ガイド guide
 
 
-### Items
+#### Items
 |JAP (word in game)|ENG (word in game)|Broken Down
 |:-:|:-:|:-:
 |Nothing|さうびなし|~ very strange choice ~
 
-### Names
+#### Names
 |Eng|Jap|Pronounced by voice actors
 |:-:|:-:|:-:
 |Emma|エマ|Gemma
 
 # Persona 5 Strikers [^](#Table-Of-Content)
 
+# Yakuza 0 [^](#Table-Of-Content)
 
 # Rocket League [^](#Table-Of-Content)
-## Foreword
+### Foreword
 Rocket League on Steam doesn't have Japanese language to choose from. To switch the games language to Japanese add following command into Rocket League's Launch Options: 
 ```
 -Language=JPN
 ```
 
-## Important Vocab
+### Important Vocab
 |Jap|Eng|Broken down
 |:-:|:-:|:-:
 |プレイ|Play
