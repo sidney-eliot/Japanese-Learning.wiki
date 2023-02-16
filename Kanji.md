@@ -55,17 +55,6 @@
 |同|same - agree - equal
 |死|death - die - decease - death penalty
 |美|beauty - beautiful
-|NUMBERS|---|---
-|一|one|いち (ichi)
-|二|two|に (ni)
-|三|three|さん (san)
-|四|four|よん (yon)/ し (shi)
-|五|five|ご (go)
-|六|six|ろく (roku)
-|七|seven|なな (nana)/ しち (shichi)
-|八|eight|はち (hachi)
-|九|nine|く (ku)/ きゅう(kyuu)
-|十|ten|じゅう (juu)
 
 - https://en.wikipedia.org/wiki/List_of_kanji_by_stroke_count
 - https://www.thejapanesepage.com/node/kanji/dictionaryframe.htm
