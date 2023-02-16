@@ -27,12 +27,16 @@ Things that make this game good for learning Japanese:
 ### Resources From Mod Author and Others
 - [DQXI-S Full Dialogue Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
 - [DQXI-S Cutscene Translations](https://docs.google.com/spreadsheets/d/1QEsDkfFBLGZtDkybJefVQZ35wSFewPCNfTBJRpyMR5Y/edit#gid=2128872957)
----
+
+===
+
 - [Monster Names](https://www.nexusmods.com/dragonquestxi/articles/7)
 - [Location Names](https://www.nexusmods.com/dragonquestxi/articles/8)
 - [Character Names](https://www.nexusmods.com/dragonquestxi/articles/12)
 - [Spell Names](https://www.nexusmods.com/dragonquestxi/articles/6)
----
+
+===
+
 - [Learn Japanese from Dragon Quest 11 | Japanese Quest](https://www.youtube.com/playlist?list=PLUiSI6qGVDKuIxBYyiL1AHInwe7_HZc5B)
 
 ### Important Vocab
