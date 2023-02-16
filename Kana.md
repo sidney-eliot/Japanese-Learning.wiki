@@ -13,4 +13,4 @@ for a total of 71 kana characters.
 
 _(https://en.wikibooks.org/wiki/Japanese/Kana_chart)_
 
-<img src="https://user-images.githubusercontent.com/85735034/189753372-8caab3d5-fd05-4739-9edb-f037f6569456.png" width = 1000>
+<img src="https://user-images.githubusercontent.com/85735034/189753372-8caab3d5-fd05-4739-9edb-f037f6569456.png" width = 500>
