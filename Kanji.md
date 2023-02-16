@@ -9,8 +9,6 @@
 |人|human being - person - people - man|
 |手|hand|
 |顔|face - expression
-|股|thigh - crotch - groin
-|太|plump - thick - fat - fatty|(ふと)futo
 |---|---|---
 |大|**big** - large|
 |小|**small** - little|
