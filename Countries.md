@@ -25,4 +25,7 @@ Unlike English where there are 2 different words for the country name and langua
 |Canada|-|カナダ
 |Egypt|-|エジプト
 |Africa|-|アフリカ
+|India|-|インド
 |Russia|-|ロシア
+
+https://www.learn-japanese-adventure.com/japanese-country-names.html
