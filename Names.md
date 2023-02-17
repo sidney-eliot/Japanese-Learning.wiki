@@ -22,3 +22,4 @@ It's worth noting that the meaning can differ between its short and long forms. 
 - https://en.wikipedia.org/wiki/Category:Japanese_feminine_given_names
 - https://www.verywellfamily.com/most-popular-japanese-baby-names-2028078
 - https://voyapon.com/most-popular-first-names-japan/
+- https://tangorin.com/names?search=%23female
