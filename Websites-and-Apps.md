@@ -1,9 +1,11 @@
-## kana/ Kanji/ Vocab
+When choosing a flashcard app one should make sure it uses the Spaced Repetition System (SRS). Because that's by far the best system to learn vocab.
+
+## Kana/ Kanji/ Vocab
 |Link|Purpose|Availability
 |:-:|:-:|:-:
 |[RealKana](https://realkana.com/)|Kana Learning|Website/ IOS/ Mac ~ paid on IOS/ Mac
 |[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|IOS/ Mac ~ free
-|[Anki](https://apps.ankiweb.net/)|SRS based Flashcards|Website/ Android/ Windows/ IOS/ Mac/ ~ paid on IOS/ Mac
+|[Anki](https://apps.ankiweb.net/)|Flashcards (SRS)|Website/ Android/ Windows/ IOS/ Mac/ ~ paid on IOS/ Mac
 |[WaniKani](https://www.wanikani.com/)|Kanji Learning
 |[Migaku](https://www.migaku.io/)|Power Tool|paid
 
@@ -19,6 +21,18 @@
 |[Imabi](https://imabi.net/)|
 |[A Year To Learn Japanese](https://docs.google.com/document/d/10bRzVblKVOsQJjTc2PIi1Gbj_LrsJCkMkh0SutXCZdI)
 |[A short overview of learning tools](https://www.reddit.com/r/LearnJapanese/comments/k9nw7t/yes_you_can_teach_yourself_japanese_to_a_high/)|
+
+## Dictionaries
+|Link|Features|
+|:-:|:-:|:-:
+|[Tangorin](https://tangorin.com/)|Radical search/ 
+|[Jisho](https://jisho.org/)|
+|[Takoboto](https://takoboto.jp)|
+|[Kotobank](https://kotobank.jp/)|
+|[Weblio](https://ejje.weblio.jp/)|
+|[Alc](https://eow.alc.co.jp/)|
+|[Shirabe Jisho](https://ricoapps.com/) app _(IOS/ Mac - free)_|
+|[Japanese](http://japaneseapp.com/) app by renzo Inc. _(Android/ IOS/ Mac - free)_|
 
 ## Books
 |Link|Purpose
@@ -46,12 +60,3 @@
 - [r/LearnJapanese sub-reddit](https://www.reddit.com/r/LearnJapanese/)
 
 
-## Dictionaries
-- [Tangorin](https://tangorin.com/)
-- [Jisho](https://jisho.org/)
-- [Takoboto](https://takoboto.jp)
-- [Kotobank](https://kotobank.jp/)
-- [Weblio](https://ejje.weblio.jp/)
-- [Alc](https://eow.alc.co.jp/)
-- [Shirabe Jisho](https://ricoapps.com/) app _(IOS/ Mac - free)_
-- [Japanese](http://japaneseapp.com/) app by renzo Inc. _(Android/ IOS/ Mac - free)_
