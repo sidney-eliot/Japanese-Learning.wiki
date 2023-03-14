@@ -1,9 +1,9 @@
 
 |Kanji|English|Hiragana + Romanji
 |:-:|:-:|:-:
-|女|**woman** - female - female sex(gender) - female lover - girlfriend - mistress|おんな (o'n'na)
-|男|**male** - man - guy|(otoko)
-|子|child - young - young woman|こ (ko)
+|女|**woman** - female - female sex(gender) - female lover - girlfriend - mistress|
+|男|**male** - man - guy|
+|子|child - young - young woman|
 |母|mother
 |父|father
 |人|human being - person - people - man|
@@ -19,7 +19,7 @@
 |TIME|---|---
 |分|minute - segment - share - degree
 |時|hour - **time**
-|日|**day** - sun|(nichi)
+|日|**day** - sun|
 |月|month - moon - moon light
 |年|year
 |間|time frame - span of time
@@ -49,7 +49,7 @@
 |思|**think** - to think - to belive - to judge - to imagine - to feel - to expect - to consider - to assess - to dream - to plan|
 |入|enter - insert|
 |媟|lewd - lust after - act indecently|
-|何|what - what? - hey!|(nani)
+|何|what - what? - hey!|
 |食|**eat** - food - meal|
 |禁|ban - forbid - prohibition|
 |同|same - agree - equal
