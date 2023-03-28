@@ -17,7 +17,7 @@
 
 The Japanese and international version of this game are quite different. The Japanese version completely lacks any sort of voice acting and is also missing allot of content and polish. It's also harder to get this version due to region locking. The international version has both English and Japanese (dubbed) voice acting as well as more content, it however does not have any Japanese text. The solution is to get the international version and use these 2 mods ([EN-JP translation (for international version)](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/78?tab=description), [Retranslation Project (for international and Japanese version)](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/75)) to add the Japanese text back in. Currently these mods don't have Furigana, but that might be added in the future.
 
-Things that make this game good for learning Japanese:
+### Things that make this game good for learning Japanese
 - Japanese voice acting and text
 - Almost all dialog is press to continue, even in cut senses
 - Furigana (only JP version, currently not in the mod)
