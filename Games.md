@@ -15,7 +15,7 @@
 
 ### Foreword
 
-The Japanese and international version of this game are quite different. The Japanese version completely lacks any sort of voice acting and is also missing allot of content and polish. It's also harder to get this version due to region locking. The international version has both English and Japanese (dubbed) voice acting as well as more content, it however does not have any Japanese text. The solution is to get the international version and use these 2 mods ([EN-JP Nihongo-yaku (kokusai-ban). Japanese translation (international version)](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/78?tab=description), [Dragon Warrior 11 Retranslation Project](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/75)) to add the Japanese text back in. Currently these mods don't have Furigana, but that might be added in the future.
+The Japanese and international version of this game are quite different. The Japanese version completely lacks any sort of voice acting and is also missing allot of content and polish. It's also harder to get this version due to region locking. The international version has both English and Japanese (dubbed) voice acting as well as more content, it however does not have any Japanese text. The solution is to get the international version and use these 2 mods ([EN-JP translation (for international version)](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/78?tab=description), [Retranslation Project (for international and Japanese version)](https://www.nexusmods.com/dragonquestxisdefinitiveedition/mods/75)) to add the Japanese text back in. Currently these mods don't have Furigana, but that might be added in the future.
 
 Things that make this game good for learning Japanese:
 - Japanese voice acting and text
@@ -128,7 +128,7 @@ Rocket League on Steam doesn't have Japanese language to choose from. To switch 
 |コソペテイテイブ|Competitive|
 |2対2|2v2/ 2 on 2|対 (kanji) versus, opposite<br>対 (つい) pair, couple, set
 |全敗|Matches|全敗 (ぜんぱい)
-|戻る|Back|戻る (もどる)<br> (kanji)戻 return, revert, go backwards
+|戻る|Back|戻る (もどる)<br>戻 (kanji) return, revert, go backwards
 
 
 # Overwatch [^](#Table-Of-Content)
