@@ -1,13 +1,15 @@
+# Days/ Weeks/ Months/ Years
+
 |Kanji|English|Context
 |---|---|---|
-|先|previous/ before|Used by 先週 (last week)
-|今|now|Used by 今週 (this week) and 今日 (today)
-|来|next|Used by 来週 (next week)
-|昨|previous|Used by 昨日 (yesterday)<br>The reason why yesterday uses 昨 instead of 先 like weeks do, is because yesterday is a single day while a week is a period of time.
-|明|bright|Used by 明日 (tomorrow)<br>The reason why tomorrow uses 明 instead of 来 like weeks do, is because tomorrow is a single day while a week is a period of time.<br><br>It's also interesting to note that the kanji 明 (bright) is used because Japanese like to image that tomorrow will be a good day.
-|間|interval|Used to describe a period of time. Weeks, months and years use it 三週間前 (3 weeks ago), days however not 三日前 (3 days ago). And example of where days use it would be 三日間の旅行 (a three-day trip).
-|数|number
-|前 (not a kanji)|several
+|先|previous/ before|Used in 先週 (last week)
+|今|now|Used in 今週 (this week) and 今日 (today)
+|来|next|Used in 来週 (next week)
+|昨|previous|Used in 昨日 (yesterday)<br>The reason why yesterday uses 昨 instead of 先 like weeks do, is because yesterday is a single day while a week is a period of time.
+|明|bright|Used in 明日 (tomorrow)<br>The reason why tomorrow uses 明 instead of 来 like weeks do, is because tomorrow is a single day while a week is a period of time.<br><br>It's also interesting to note that the kanji 明 (bright) is used because Japanese like to image that tomorrow will be a good day.
+|間|interval|Used in 三週間前 (3 weeks ago)<br>Used to describe a period of time. Weeks, months and years use it 三週間前 (3 weeks ago), days however not 三日前 (3 days ago). And example of where days use it would be 三日間の旅行 (a three-day trip).
+|数(not a kanji)|several|Used in 数日前 (several days ago)
+|前|ago/ before|Used in 数日前 (several days ago)
 
 
 
@@ -63,3 +65,20 @@ _(English - Kanji - Hiragana)_
 
 </td></tr>
 </table>
+
+# Months
+
+|English|Kanji|Hiragana
+|---|---|---|---
+|❄️ January|一月|いちがつ
+|❄️ February|二月|にがつ
+|🌸 March|三月|さんがつ
+|🌸 April|四月|しがつ
+|🌸 May|五月|ごがつ
+|☀️ June|六月|ろくがつ
+|☀️ July|七月|しちがつ
+|☀️ August|八月|はちがつ
+|🍁 September|九月|くがつ
+|🍁 October|十月|じゅうがつ
+|🍁 November|十一月|じゅういちがつ
+|❄️ December|十二月|じゅうにがつ
