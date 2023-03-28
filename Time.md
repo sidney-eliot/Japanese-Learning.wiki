@@ -17,7 +17,7 @@ _(English - Kanji - Hiragana)_
 |today|今日|きょう
 |tomorrow|明日|あした
 |3 days ago|三日前|みっかまえ
-|several/ some/ a couple of <br>- days ago|数日前|すうじつまえ
+|several/<br>some/<br>a couple of days ago|数日前|すうじつまえ
 
 </td><td valign="top">
 
