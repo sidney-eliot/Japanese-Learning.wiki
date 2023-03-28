@@ -1,4 +1,7 @@
-Kigo are words or phrases in Japanese poetry, especially haiku, that are associated with a particular seasons. They provide a cultural and emotional context for the poem, evoking a sense of the changing seasons and the natural world. Kigo can be simple words such as "cherry blossoms", "autumn leaves" or more abstract concepts such as "loneliness" or "transience" which are associated with a particular season.
+# What are Kigo
+Kigo (季語 -  きご ) are words or phrases in Japanese poetry, especially haiku, that are associated with a particular seasons. They provide a cultural and emotional context for the poem, evoking a sense of the changing seasons and the natural world. Kigo can be simple words such as "cherry blossoms", "autumn leaves" or more abstract concepts such as "loneliness" or "transience" which are associated with a particular season.
+
+https://www.cs.mcgill.ca/~rwest/wikispeedia/wpcd/wp/k/Kigo.htm
 
 ### Spring (春):
 
@@ -7,6 +10,9 @@ Kigo are words or phrases in Japanese poetry, especially haiku, that are associa
 - cuckoo - ホトトギス (ほととぎす)
 - dandelion - タンポポ (たんぽぽ)
 - warm wind - 暖かい風 (あたたかい - かぜ)
+- frogs
+- hanamatsuri 
+- Hinamatsuri 
 
 ### Summer (夏):
 
@@ -15,6 +21,11 @@ Kigo are words or phrases in Japanese poetry, especially haiku, that are associa
 - beach 浜辺 - (はまべ)
 - lotus flower - 蓮 (れん)
 - evening cool - 夕涼み (ゆうすず)
+- cicada
+- Rainy season
+- water lily
+- wisteria
+- Iris
 
 ### Autumn (秋):
 
@@ -23,6 +34,11 @@ Kigo are words or phrases in Japanese poetry, especially haiku, that are associa
 - harvest moon - 中秋の名月 (chūshū no meigetsu)
 - persimmon - 柿 (kaki)
 - migrating geese - 渡り鳥 (wataridori)
+- typhoon
+- thunder
+- insects
+- crickets
+- milkey way (amanogawa, lit. "river of heaven"), because in the autumn it is most visible in Japan. It is associated with Tanabata.
 
 ### Winter (冬):
 
@@ -31,3 +47,4 @@ Kigo are words or phrases in Japanese poetry, especially haiku, that are associa
 - camellia - 椿 (tsubaki)
 - plum blossoms - 梅 (ume)
 - cold wind - 冷たい風 (tsumetai kaze)
+- Calendar vendor
