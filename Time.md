@@ -69,7 +69,7 @@ _(English - Kanji - Hiragana)_
 # Months
 
 |English|Kanji|Hiragana
-|---|---|---|---
+|---|---|---|
 |❄️ January|一月|いちがつ
 |❄️ February|二月|にがつ
 |🌸 March|三月|さんがつ
