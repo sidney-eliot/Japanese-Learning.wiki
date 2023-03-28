@@ -1,7 +1,13 @@
-|English|Kanji|Hiragana|
-|:--|:-:|:--|
-|before|先|まえ|
-
+|Kanji|English|Context
+|---|---|---|
+|先|previous/ before|Used by 先週 (last week)
+|今|now|Used by 今週 (this week)
+|来|next|Used by 来週 (next week)
+|昨|previous|Used by 昨日 (yesterday).<br>The reason why yesterday uses 昨 instead of 先 like weeks do, is because yesterday is a single day while a week is a period of time.
+|明|bright|Used by 明日 (tomorrow).<br>The reason why tomorrow uses 明 instead of 来 like weeks do, is because tomorrow is a single day while a week is a period of time.<br><br>It's also interesting to note that the kanji 明 (bright) is used because Japanese like to image that tomorrow will be a good day.
+|間|interval|Used to describe a period of time. Weeks, months and years use it 三週間前 (3 weeks ago), days however not 三日前 (3 days ago). And example of where days use it would be 三日間の旅行 (a three-day trip).
+|数|number
+|前 (not a kanji)|several
 
 
 
@@ -27,14 +33,14 @@ _(English - Kanji - Hiragana)_
 |this week|今週|こんしゅう
 |next week|来週|らいしゅう
 |3 weeks ago|三週間前|さんしゅうかんまえ
-|several/ some/ a couple of <br>- weeks ago|数週間前|すうしゅうかんまえ
+|several/<br>some/<br>a couple of weeks ago|数週間前|すうしゅうかんまえ
 
 </td></tr>
 </table>
 
 
 <table>
-<tr> <th>Months</th> <th>years</th> </tr>
+<tr> <th>Months</th> <th>Years</th> </tr>
 <tr><td valign="top">
 
 |month|月|つき
@@ -43,7 +49,7 @@ _(English - Kanji - Hiragana)_
 |this month|今月|こんげつ
 |next month|来月|らいげつ
 |3 months ago|三ヶ月前|さんかげつまえ
-|several/ some/ a couple of <br>- months ago|数ヶ月前|すうかげつまえ
+|several/<br>some/<br>a couple of months ago|数ヶ月前|すうかげつまえ
 
 </td><td valign="top">
 
@@ -53,7 +59,7 @@ _(English - Kanji - Hiragana)_
 |this year|今年|ことし
 |next year|来年|らいねん
 |3 years ago|三年前|さんねんまえ
-|several/ some/ a couple of <br>- years ago|数年前|すうねんまえ
+|several/<br>some/<br>a couple of years ago|数年前|すうねんまえ
 
 </td></tr>
 </table>
