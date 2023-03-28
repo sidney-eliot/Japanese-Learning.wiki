@@ -7,7 +7,7 @@
 
 _(English - Kanji - Hiragana)_
 <table>
-<tr> <th>Days</th> <th>Weeks</th> <th>Months</th> <th>years</th> </tr>
+<tr> <th>Days</th> <th>Weeks</th> </tr>
 <tr><td valign="top">
 
 
@@ -25,7 +25,13 @@ _(English - Kanji - Hiragana)_
 |this week|今週|こんしゅう|
 |next week|来週|らいしゅう|
 
-</td><td valign="top">
+</td></tr>
+</table>
+
+
+<table>
+<tr> <th>Months</th> <th>years</th> </tr>
+<tr><td valign="top">
 
 |month|月|つき|
 |:--|:-:|:--|
