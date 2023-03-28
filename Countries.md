@@ -9,8 +9,8 @@ Unlike English where there are 2 different words for the country name and langua
 |Asia|-|アジア
 |Japan|日本|にほん / にっぽん
 |Korea|朝鮮|ちょうせん
-|North Korea 👹|北鮮|ほくせん
 |South Korea|南鮮|なんせん
+|North Korea 👹|北鮮|ほくせん
 |China|中国|ちゅうごく
 |Europe|-|ヨーロッパ
 |Germany|-|ドイツ
