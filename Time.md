@@ -70,6 +70,16 @@ _(English - Kanji - Hiragana)_
 
 |English|Kanji|Hiragana
 |---|---|---|
+|Seasons|季節|きせつ
+|🌸 Spring|春|はる
+|☀️ Summer|夏|なつ
+|🍁 Autumn|秋|あき
+|❄️ Winter|冬|ふゆ
+
+
+
+|English|Kanji|Hiragana
+|---|---|---|
 |❄️ January|一月|いちがつ
 |❄️ February|二月|にがつ
 |🌸 March|三月|さんがつ
