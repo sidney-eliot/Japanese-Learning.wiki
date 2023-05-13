@@ -3,3 +3,5 @@
 - [4H Japanese Lesson](https://www.youtube.com/watch?v=8YV8KmfBbBM)
 
 - [Badass Women in Japanese History](https://www.tofugu.com/japan/higuchi-ichiyo/)
+
+- https://www.youtube.com/watch?v=AXmPavo_quc
