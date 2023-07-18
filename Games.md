@@ -4,8 +4,10 @@
 - [Persona 5 Strikers](#Persona-5-Strikers-)
 - [Yakuza 0](#Yakuza-0-)
 - [Rocket League](#Rocket-League-)
+- [Genshin Impact](#Genshin-Impact-)
 - [Overwatch](#Overwatch-)
 - [League of Legends](#League-of-Legends-)
+
 
 
 # General [^](#Table-Of-Content)
@@ -129,6 +131,12 @@ Rocket League on Steam doesn't have Japanese language to choose from. To switch 
 |2対2|2v2/ 2 on 2|対 (kanji) versus, opposite<br>対 (つい) pair, couple, set
 |全敗|Matches|全敗 (ぜんぱい)
 |戻る|Back|戻る (もどる)<br>戻 (kanji) return, revert, go backwards
+
+# Genshin Impact [^](#Table-Of-Content)
+
+Voice Line Sites:
+- https://zathong.com/genshin-impact-voice-lines/
+- https://genshin-impact.fandom.com/wiki/Category:Character_Voice-Overs
 
 
 # Overwatch [^](#Table-Of-Content)
