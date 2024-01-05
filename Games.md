@@ -140,6 +140,32 @@ Voice Line Sites:
 
 
 # Overwatch [^](#Table-Of-Content)
+|Jap|Eng|Broken down
+|:-:|:-:|:-:
+|プレイ|Play
+||Heros
+||Shop
+||Battle Pass
+||Social
+||Career Profile
+||Challanges
+||Progression
+||Exit To Desktop
+|-|-
+||Unranked
+|Competitive
+||Quick Play - Role Que
+||Quick Play - Open Que
+||Role Select
+||Tank
+||Damage
+||Support
+||All
+||<1 min
+||Ready
+||Chat
+||Back
+
 
 
 # League of Legends [^](#Table-Of-Content)
