@@ -143,9 +143,9 @@ Voice Line Sites:
 |Jap|Eng|Broken down
 |:-:|:-:|:-:
 |プレイ|Play
-||Heros
-||Shop
-||Battle Pass
+|ヒーロー|Heros
+|ショップ|Shop
+|バトルパス|Battle Pass
 ||Social
 ||Career Profile
 ||Challanges
@@ -153,20 +153,24 @@ Voice Line Sites:
 ||Exit To Desktop
 |-|-
 ||Unranked
-|Competitive
+||Competitive
 ||Quick Play - Role Que
 ||Quick Play - Open Que
 ||Role Select
-||Tank
-||Damage
-||Support
-||All
-||<1 min
-||Ready
-||Chat
-||Back
+|タンク|Tank
+|ダメージ|Damage
+|サポート|Support
+|すべて|All
+|1分未満|<1 min
+|準備完了|Ready
+|チャット|Chat
+|戻る|Back
 
-
+```
+--tank_Locale JaJP
+--tank_Locale EnUS
+--tank_Locale DeDE
+```
 
 # League of Legends [^](#Table-Of-Content)
 
