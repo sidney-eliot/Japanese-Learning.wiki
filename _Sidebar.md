@@ -11,9 +11,7 @@
 ### [Radicals](https://github.com/sidney-eliot/japanese-learning/wiki/Radicals)
 
 # Immersion
-### [Podcast Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Podcast-Immersion)
-### [YouTube Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/YouTube-Immersion)
-### [Anime Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Anime-Immersion)
+### [Listening Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Podcast-Listening)
 ### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
 ### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
 
