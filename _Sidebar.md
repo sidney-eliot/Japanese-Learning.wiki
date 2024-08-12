@@ -29,5 +29,5 @@
 
 
 # Japanese Learning Tools
-### [Websites and Apps](https://github.com/sidney-eliot/japanese-learning/wiki/Websites-and-Apps)
+### [Websites, Apps & Books](https://github.com/sidney-eliot/japanese-learning/wiki/Websites,-Apps-&-Books)
 ### [Creating Anki Decks](https://github.com/sidney-eliot/japanese-learning/wiki/Creating-Anki-Decks)
