@@ -8,11 +8,12 @@
 ### [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
 ### [Time](https://github.com/sidney-eliot/japanese-learning/wiki/Time)
 ### [Countries](https://github.com/sidney-eliot/japanese-learning/wiki/Countries)
-### [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
 ### [Names](https://github.com/sidney-eliot/japanese-learning/wiki/Names)
 ### [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
 ### [Manga Phrases](https://github.com/sidney-eliot/japanese-learning/wiki/Manga-Phrases)
 
+# Japanese Culture
+### [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
 
 # Test
 
