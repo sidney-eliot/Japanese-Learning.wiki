@@ -31,6 +31,5 @@
 ### [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
 
 
-# Japanese Learning Tools
-### [Websites, Apps & Books](https://github.com/sidney-eliot/japanese-learning/wiki/Websites,-Apps-&-Books)
+# Misc
 ### [Creating Anki Decks](https://github.com/sidney-eliot/japanese-learning/wiki/Creating-Anki-Decks)
