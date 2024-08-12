@@ -25,7 +25,7 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 ## Dictionaries
 |Link|Features|
 |:-:|:-:
-|[Tangorin](https://tangorin.com/)|Radical search/ 
+|[Tangorin](https://tangorin.com/)|Radical search
 |[Jisho](https://jisho.org/)|
 |[Takoboto](https://takoboto.jp)|
 |[Kotobank](https://kotobank.jp/)|
