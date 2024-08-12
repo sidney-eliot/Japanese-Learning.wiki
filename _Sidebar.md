@@ -4,7 +4,7 @@
 ### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
 ### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
 
-# Thematic Words
+# Thematic Vocab
 ### [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
 ### [Time](https://github.com/sidney-eliot/japanese-learning/wiki/Time)
 ### [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
