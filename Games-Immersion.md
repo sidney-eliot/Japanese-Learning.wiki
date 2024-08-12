@@ -1,4 +1,4 @@
-# Table Of Content
+## Table Of Content
 - [General](#General-)
 - [Dragon Quest XI](#Dragon-Quest-XI-Definitive-Edition-)
 - [Persona 5 Strikers](#Persona-5-Strikers-)
@@ -10,10 +10,10 @@
 
 
 
-# General [^](#Table-Of-Content)
+## General [^](#Table-Of-Content)
 
 
-# Dragon Quest XI Definitive Edition [^](#Table-Of-Content)
+## Dragon Quest XI Definitive Edition [^](#Table-Of-Content)
 
 ### Foreword
 
@@ -108,11 +108,11 @@ The Japanese and international version of this game are quite different. The Jap
 |:-:|:-:|:-:
 |Emma|エマ|Gemma
 
-# Persona 5 Strikers [^](#Table-Of-Content)
+## Persona 5 Strikers [^](#Table-Of-Content)
 
-# Yakuza 0 [^](#Table-Of-Content)
+## Yakuza 0 [^](#Table-Of-Content)
 
-# Rocket League [^](#Table-Of-Content)
+## Rocket League [^](#Table-Of-Content)
 ### Foreword
 Rocket League on Steam doesn't have Japanese language to choose from. To switch the games language to Japanese add following command into Rocket League's Launch Options: 
 ```
@@ -132,14 +132,14 @@ Rocket League on Steam doesn't have Japanese language to choose from. To switch 
 |全敗|Matches|全敗 (ぜんぱい)
 |戻る|Back|戻る (もどる)<br>戻 (kanji) return, revert, go backwards
 
-# Genshin Impact [^](#Table-Of-Content)
+## Genshin Impact [^](#Table-Of-Content)
 
 Voice Line Sites:
 - https://zathong.com/genshin-impact-voice-lines/
 - https://genshin-impact.fandom.com/wiki/Category:Character_Voice-Overs
 
 
-# Overwatch [^](#Table-Of-Content)
+## Overwatch [^](#Table-Of-Content)
 |Jap|Eng|Broken down
 |:-:|:-:|:-:
 |プレイ|Play
@@ -172,7 +172,7 @@ Voice Line Sites:
 --tank_Locale DeDE
 ```
 
-# League of Legends [^](#Table-Of-Content)
+## League of Legends [^](#Table-Of-Content)
 
 
 
