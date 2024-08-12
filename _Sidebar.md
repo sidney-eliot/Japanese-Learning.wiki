@@ -1,5 +1,5 @@
 # Resources
-### [Unsorted Link Storage](https://github.com/sidney-eliot/japanese-learning/wiki/Unsorted-Link-Storage)
+### [Links](https://github.com/sidney-eliot/japanese-learning/wiki/Links)
 
 
 # Grammar & Vocab
