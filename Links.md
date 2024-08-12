@@ -22,6 +22,19 @@
 |[Japanese in Mangaland](http://www.amazon.co.uk/Marc-Bernabe/e/B00JLKBV7G/ref=sr_ntt_srch_lnk_118?qid=1453848316&sr=1-118)
 |[Making Sense of Japanese - What the Textbooks Don't Tell You](http://www.amazon.co.uk/Making-Sense-Japanese-What-Textbooks/dp/156836492X/ref=dp_ob_title_bk)
 
+## Japanese News
+- [TODAI: Easy Japanese News](https://easyjapanese.net/) _(Android/ IOS/ Mac/ Browser - free)_
+
+
+## Article Sites
+- [Tofugu](https://www.tofugu.com)
+
+
+## Communities
+- [Japanese Stack Exchange](https://japanese.stackexchange.com/)
+- [r/japanese sub-reddit](https://www.reddit.com/r/japanese/)
+- [r/LearnJapanese sub-reddit](https://www.reddit.com/r/LearnJapanese/)
+
 
 ## Unsorted Links
 - [How to learn Jap](https://www.youtube.com/watch?v=bdK4xBJpox0)
