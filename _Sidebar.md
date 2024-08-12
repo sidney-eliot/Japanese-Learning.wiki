@@ -1,12 +1,15 @@
 
 
+# Reading
+## [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/games-immersion)
+## [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/software-immersion)
+
 
 # Test
 
 ## [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
 ## [Countries](https://github.com/sidney-eliot/japanese-learning/wiki/Countries)
 ## [Creating Anki Decks](https://github.com/sidney-eliot/japanese-learning/wiki/Creating-Anki-Decks)
-## [Games](https://github.com/sidney-eliot/japanese-learning/wiki/Games)
 ## [Grammer](https://github.com/sidney-eliot/japanese-learning/wiki/Grammer)
 ## [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
 ## [Kana](https://github.com/sidney-eliot/japanese-learning/wiki/Kana)
@@ -16,7 +19,6 @@
 ## [Names](https://github.com/sidney-eliot/japanese-learning/wiki/Names)
 ## [Radicals](https://github.com/sidney-eliot/japanese-learning/wiki/Radicals)
 ## [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
-## [Software](https://github.com/sidney-eliot/japanese-learning/wiki/Software)
 ## [Time](https://github.com/sidney-eliot/japanese-learning/wiki/Time)
 ## [Unsorted Link Storage](https://github.com/sidney-eliot/japanese-learning/wiki/Unsorted-Link-Storage)
 ## [Websites and Apps](https://github.com/sidney-eliot/japanese-learning/wiki/Websites-and-Apps)
