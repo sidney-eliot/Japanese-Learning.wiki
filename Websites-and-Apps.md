@@ -7,7 +7,7 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 |[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|iOS / Mac (free)
 |[RealKana](https://realkana.com/)|Kana Learning|Website/ iOS / Mac (paid on Apple platforms)
 |[WaniKani](https://www.wanikani.com/)|Kanji Learning
-|[Migaku](https://www.migaku.io/)|Power Tool|paid
+|[Migaku](https://www.migaku.io/)|Power Tool|(paid)
 
 ## Complete Guides
 |Link|Info
