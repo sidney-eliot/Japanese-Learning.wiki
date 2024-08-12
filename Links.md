@@ -1,4 +1,4 @@
-# Complete Guides
+## Complete Guides
 |Link|Info
 |:-:|:-:
 |[The Moe Way](https://learnjapanese.moe/)|
@@ -11,7 +11,7 @@
 |[A Year To Learn Japanese](https://docs.google.com/document/d/10bRzVblKVOsQJjTc2PIi1Gbj_LrsJCkMkh0SutXCZdI)
 |[A short overview of learning tools](https://www.reddit.com/r/LearnJapanese/comments/k9nw7t/yes_you_can_teach_yourself_japanese_to_a_high/)|
 
-# Books
+## Books
 |Link|Purpose
 |:-:|:-:
 |[Kodansha Kanji Learner's Course](http://www.amazon.com/Kodansha-Kanji-Learners-Course-Step/dp/1568365268/ref=pd_sim_14_5?ie=UTF8&dpID=51VW2vnGw9L&dpSrc=sims&preST=_AC_UL160_SR108%2C160_&refRID=0GT6TS8F62HVZ9K05SJX)|Kanji Learning
@@ -23,7 +23,7 @@
 |[Making Sense of Japanese - What the Textbooks Don't Tell You](http://www.amazon.co.uk/Making-Sense-Japanese-What-Textbooks/dp/156836492X/ref=dp_ob_title_bk)
 
 
-# Unsorted Links
+## Unsorted Links
 - [How to learn Jap](https://www.youtube.com/watch?v=bdK4xBJpox0)
 - [How to learn Jap](https://www.youtube.com/watch?v=7b0EE3mTn3g)
 - [4H Japanese Lesson](https://www.youtube.com/watch?v=8YV8KmfBbBM)
