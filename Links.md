@@ -12,17 +12,6 @@
 |[A short overview of learning tools](https://www.reddit.com/r/LearnJapanese/comments/k9nw7t/yes_you_can_teach_yourself_japanese_to_a_high/)|
 
 
-When choosing a flashcard app one should make sure it uses the Spaced Repetition System (SRS). Because that's by far the best system to learn vocab.
-
-## Kana/ Kanji/ Vocab
-|Link|Purpose|Availability
-|:-:|:-:|:-:
-|[Anki](https://apps.ankiweb.net/)|Flashcards (SRS)|Website / Android / Windows / iOS / Mac<br>(paid on Apple platforms)
-|[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|iOS / Mac<br>(free)
-|[RealKana](https://realkana.com/)|Kana Learning|Website/ iOS / Mac<br>(paid on Apple platforms)
-|[WaniKani](https://www.wanikani.com/)|Kanji Learning
-|[Migaku](https://www.migaku.io/)|Power Tool|(paid)
-
 ## Books
 |Link|Purpose
 |:-:|:-:
@@ -37,6 +26,18 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 
 ## Article Sites
 - [Tofugu](https://www.tofugu.com)
+
+
+## Japanese Learning Apps
+When choosing a flashcard app one should make sure it uses the Spaced Repetition System (SRS). Because that's by far the best system to learn vocab.
+
+|Link|Purpose|Availability
+|:-:|:-:|:-:
+|[Anki](https://apps.ankiweb.net/)|Flashcards (SRS)|Website / Android / Windows / iOS / Mac<br>(paid on Apple platforms)
+|[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|iOS / Mac<br>(free)
+|[RealKana](https://realkana.com/)|Kana Learning|Website/ iOS / Mac<br>(paid on Apple platforms)
+|[WaniKani](https://www.wanikani.com/)|Kanji Learning
+|[Migaku](https://www.migaku.io/)|Power Tool|(paid)
 
 
 ## Communities
