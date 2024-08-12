@@ -9,8 +9,8 @@
 ### [Grammar](https://github.com/sidney-eliot/japanese-learning/wiki/Grammar)
 ### [Kana](https://github.com/sidney-eliot/japanese-learning/wiki/Kana)
 ### [Kanji](https://github.com/sidney-eliot/japanese-learning/wiki/Kanji)
-### [Kigo](https://github.com/sidney-eliot/japanese-learning/wiki/Kigo)
 ### [Radicals](https://github.com/sidney-eliot/japanese-learning/wiki/Radicals)
+### [Kigo](https://github.com/sidney-eliot/japanese-learning/wiki/Kigo)
 
 # Immersion
 ### [Listening Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Listening-Immersion)
