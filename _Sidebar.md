@@ -10,6 +10,12 @@
 ### [Kigo](https://github.com/sidney-eliot/japanese-learning/wiki/Kigo)
 ### [Radicals](https://github.com/sidney-eliot/japanese-learning/wiki/Radicals)
 
+# Immersion
+### [Podcast Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Podcast-Immersion)
+### [YouTube Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/YouTube-Immersion)
+### [Anime Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Anime-Immersion)
+### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
+### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
 
 # Thematic Vocab
 ### [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
@@ -18,11 +24,6 @@
 ### [Names](https://github.com/sidney-eliot/japanese-learning/wiki/Names)
 ### [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
 ### [Manga Phrases](https://github.com/sidney-eliot/japanese-learning/wiki/Manga-Phrases)
-
-
-# Reading
-### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
-### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
 
 
 # Japanese Culture
