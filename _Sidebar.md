@@ -1,5 +1,6 @@
 # Resources
 ### [Links](https://github.com/sidney-eliot/japanese-learning/wiki/Links)
+### [Dictionaries](https://github.com/sidney-eliot/japanese-learning/wiki/Dictionaries)
 
 
 # Grammar & Vocab
