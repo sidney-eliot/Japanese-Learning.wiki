@@ -1,8 +1,8 @@
 
 
 # Reading
-## [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/games-immersion)
-## [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/software-immersion)
+### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/games-immersion)
+### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/software-immersion)
 
 
 # Test
