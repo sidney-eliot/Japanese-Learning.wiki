@@ -1,9 +1,4 @@
-aa|bb|cc
---|--|--
-ee|ff|gg
-
-
-# What are Kigo
+## What are Kigo
 Kigo (季語 -  きご ) are words or phrases in Japanese poetry, especially haiku, that are associated with a particular seasons. They provide a cultural and emotional context for the poem, evoking a sense of the changing seasons and the natural world. Kigo can be simple words such as "cherry blossoms", "autumn leaves" or more abstract concepts such as "loneliness" or "transience" which are associated with a particular season.
 
 https://www.cs.mcgill.ca/~rwest/wikispeedia/wpcd/wp/k/Kigo.htm
