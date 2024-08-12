@@ -3,9 +3,9 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 ## Kana/ Kanji/ Vocab
 |Link|Purpose|Availability
 |:-:|:-:|:-:
-|[Anki](https://apps.ankiweb.net/)|Flashcards (SRS)|Website / Android / Windows / iOS / Mac (paid on Apple platforms)
-|[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|iOS / Mac (free)
-|[RealKana](https://realkana.com/)|Kana Learning|Website/ iOS / Mac (paid on Apple platforms)
+|[Anki](https://apps.ankiweb.net/)|Flashcards (SRS)|Website / Android / Windows / iOS / Mac<br>(paid on Apple platforms)
+|[Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955)|Kana Learning|iOS / Mac<br>(free)
+|[RealKana](https://realkana.com/)|Kana Learning|Website/ iOS / Mac<br>(paid on Apple platforms)
 |[WaniKani](https://www.wanikani.com/)|Kanji Learning
 |[Migaku](https://www.migaku.io/)|Power Tool|(paid)
 
