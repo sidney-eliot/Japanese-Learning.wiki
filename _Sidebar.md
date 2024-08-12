@@ -13,8 +13,8 @@
 # Immersion
 ### [Listening Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Listening-Immersion)
 ### [Reading Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Reading-Immersion)
-### [Games Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
-### [Software Immersion](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
+### [Games Immersion (Listen + Read)](https://github.com/sidney-eliot/japanese-learning/wiki/Games-Immersion)
+### [Software Immersion (Read)](https://github.com/sidney-eliot/japanese-learning/wiki/Software-Immersion)
 
 # Thematic Vocab
 ### [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
