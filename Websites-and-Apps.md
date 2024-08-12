@@ -23,8 +23,8 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 |[A short overview of learning tools](https://www.reddit.com/r/LearnJapanese/comments/k9nw7t/yes_you_can_teach_yourself_japanese_to_a_high/)|
 
 ## Dictionaries
-|Link|Features||
-|:-:|:-:|:-:
+|Link|Features|
+|:-:|:-:
 |[Tangorin](https://tangorin.com/)|Radical search/ 
 |[Jisho](https://jisho.org/)|
 |[Takoboto](https://takoboto.jp)|
