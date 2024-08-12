@@ -25,7 +25,7 @@ _(English - Kanji - Hiragana)_
 |today|今日|きょう
 |tomorrow|明日|あした
 |3 days ago|三日前|みっかまえ
-|several/<br>some/<br>a couple of days ago|数日前|すうじつまえ
+|several /<br>some /<br>a couple of days ago|数日前|すうじつまえ
 
 </td><td valign="top">
 
@@ -35,7 +35,7 @@ _(English - Kanji - Hiragana)_
 |this week|今週|こんしゅう
 |next week|来週|らいしゅう
 |3 weeks ago|三週間前|さんしゅうかんまえ
-|several/<br>some/<br>a couple of weeks ago|数週間前|すうしゅうかんまえ
+|several /<br>some /<br>a couple of weeks ago|数週間前|すうしゅうかんまえ
 
 </td></tr>
 </table>
@@ -51,7 +51,7 @@ _(English - Kanji - Hiragana)_
 |this month|今月|こんげつ
 |next month|来月|らいげつ
 |3 months ago|三ヶ月前|さんかげつまえ
-|several/<br>some/<br>a couple of months ago|数ヶ月前|すうかげつまえ
+|several /<br>some /<br>a couple of months ago|数ヶ月前|すうかげつまえ
 
 </td><td valign="top">
 
@@ -61,7 +61,7 @@ _(English - Kanji - Hiragana)_
 |this year|今年|ことし
 |next year|来年|らいねん
 |3 years ago|三年前|さんねんまえ
-|several/<br>some/<br>a couple of years ago|数年前|すうねんまえ
+|several /<br>some /<br>a couple of years ago|数年前|すうねんまえ
 
 </td></tr>
 </table>
