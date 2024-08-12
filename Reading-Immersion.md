@@ -1,2 +1,4 @@
 ## Japanese News
-- [TODAI: Easy Japanese News](https://easyjapanese.net/) _(Android / IOS / Mac / Browser - free)_
+|News|Availability
+|:-:|:-:
+|[TODAI: Easy Japanese News](https://easyjapanese.net/)|Android / iOS / Mac / Browser (free)
