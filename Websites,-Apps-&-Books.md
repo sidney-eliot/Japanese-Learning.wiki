@@ -12,17 +12,5 @@ When choosing a flashcard app one should make sure it uses the Spaced Repetition
 
 
 
-## Japanese News
-- [TODAI: Easy Japanese News](https://easyjapanese.net/) _(Android/ IOS/ Mac/ Browser - free)_
-
-
-## Article Sites
-- [Tofugu](https://www.tofugu.com)
-
-
-## Communities
-- [Japanese Stack Exchange](https://japanese.stackexchange.com/)
-- [r/japanese sub-reddit](https://www.reddit.com/r/japanese/)
-- [r/LearnJapanese sub-reddit](https://www.reddit.com/r/LearnJapanese/)
 
 
