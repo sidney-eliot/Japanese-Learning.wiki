@@ -7,20 +7,20 @@
 # Thematic Vocab
 ### [Counting](https://github.com/sidney-eliot/japanese-learning/wiki/Counting)
 ### [Time](https://github.com/sidney-eliot/japanese-learning/wiki/Time)
-### [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
 ### [Countries](https://github.com/sidney-eliot/japanese-learning/wiki/Countries)
+### [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
+### [Names](https://github.com/sidney-eliot/japanese-learning/wiki/Names)
+### [Signs](https://github.com/sidney-eliot/japanese-learning/wiki/Signs)
+### [Manga Phrases](https://github.com/sidney-eliot/japanese-learning/wiki/Manga-Phrases)
 
 
 # Test
 
 ### [Creating Anki Decks](https://github.com/sidney-eliot/japanese-learning/wiki/Creating-Anki-Decks)
 ### [Grammer](https://github.com/sidney-eliot/japanese-learning/wiki/Grammer)
-### [Japan](https://github.com/sidney-eliot/japanese-learning/wiki/Japan)
 ### [Kana](https://github.com/sidney-eliot/japanese-learning/wiki/Kana)
 ### [Kanji](https://github.com/sidney-eliot/japanese-learning/wiki/Kanji)
 ### [Kigo](https://github.com/sidney-eliot/japanese-learning/wiki/Kigo)
-### [Manga Phrases](https://github.com/sidney-eliot/japanese-learning/wiki/Manga-Phrases)
-### [Names](https://github.com/sidney-eliot/japanese-learning/wiki/Names)
 ### [Radicals](https://github.com/sidney-eliot/japanese-learning/wiki/Radicals)
 
 ### [Unsorted Link Storage](https://github.com/sidney-eliot/japanese-learning/wiki/Unsorted-Link-Storage)
